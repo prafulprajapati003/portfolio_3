@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Praful Prajapati | Java Developer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #f1f5f9;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      margin-top: 2%;
+      margin-left: 20%;
+      margin-right: 20%;
+      /* background: linear-gradient(135deg, #4a384e); */
+      color: black;
+    }
+
+    header h1 {
+      font-size: 40px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      color: #1e293b;
+    }
+
+    ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    ul li {
+      background: #f1f5f9;
+      padding: 8px;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    .project h3 {
+      margin-bottom: 8px;
+      color: #2575fc;
+    }
+
+    .contact p {
+      margin: 6px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 20px;
+      background: #2575fc;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #1a5edb;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    @media (max-width: 600px) {
+      ul {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Praful Prajapati</h1>
+    <p>Java Developer | Spring Boot | Backend Engineer</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate Full Stack Java Developer with hands-on experience in Spring Boot, REST APIs, ReactJS, and Oracle Database. 
+        I enjoy building scalable and efficient backend systems along with responsive user interfaces.
+        <br><br>
+        Currently pursuing my MCA, I am continuously enhancing my technical skills and exploring modern development practices to solve real-world problems.
+        <br><br>
+        I am currently working as a Full Stack Developer Intern at Bizfy, where I am gaining practical experience in developing web applications, working on both frontend and backend technologies, and collaborating in a real-world environment.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Skills</h2>
+      <ul>
+        <li>Java</li>
+        <li>Spring Boot</li>
+        <li>ReactJS</li>
+        <li>Oracle DB</li>
+        <li>REST APIs</li>
+        <li>Git & GitHub</li>
+        <li>JUnit & Mockito</li>
+      </ul>
+    </div>
+
+    <div class="card project">
+      <h2>Projects</h2>
+      <h3>AI Fitness Tracker Application</h3>
+      <p>
+        Built a cloud-native fitness app using Spring Boot microservices and React.
+        Integrated Google Gemini API for personalized recommendations.
+        Implemented secure authentication using Keycloak.
+        Used Eureka Server & API Gateway for service discovery.
+        Enabled async communication with RabbitMQ.
+        Managed config with Spring Cloud Config Server.
+      </p>
+    </div>
+
+    <div class="card contact">
+      <h2>Contact</h2>
+      <p>Email: your-email@example.com</p>
+      <p>GitHub: github.com/yourprofile</p>
+      <a href="contact.html" class="btn">Hire Me</a>      
+      <a href="Praful_fresher_fullstackdeveloper.pdf" class="btn" download="Praful_Resume">Resume</a>
+
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 Praful Prajapati. All rights reserved.
+  </footer>
+
+</body>
+</html>
